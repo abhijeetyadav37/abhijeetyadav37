@@ -83,6 +83,5 @@ Feel free to explore my repositories, share feedback, or collaborate on a projec
 
 *Turning ideas into applications, one project at a time.* 🚀
 
-- **Buy Me a Coffee<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/8197c08a-ccbf-48ac-90a0-96f80b53102c" />
- :**
-****https://buymeacoffee.com/abhijeetyadav
+- 💓 **☕ Buy Me a Coffee -https://buymeacoffee.com/abhijeetyadav**
+
