@@ -73,7 +73,7 @@ I believe in learning by building. From backend services and database integratio
 I'm always interested in connecting with developers, sharing ideas, collaborating on projects, and learning new technologies.
 
 - 🐙 **GitHub:** [@abhijeetyadav37](https://github.com/abhijeetyadav37)
-- 🌐 **Portfolio:** [abhijeetyadavportfolio.netlify.app](https://abhijeetportfolio.netlify.app/)
+- 🌐 **Portfolio:** [abhijeetyadavportfolio.netlify.app](https://abhijeetyadavportfolio.netlify.app/)
 
 Feel free to explore my repositories, share feedback, or collaborate on a project.
 
